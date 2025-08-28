@@ -13,8 +13,7 @@ class Pash < Formula
   def install
     # The 'libexec' is a directory within the Homebrew cellar that is
     # specific to this formula. It's a good place to put all the files.
-    libexec.install "pash_test.sh"
-    libexec.install "review_module.sh"
+    libexec.install Dir["*"]
 
     # The 'bin' is a directory that Homebrew adds to the user's PATH.
     # We create a symbolic link from the 'bin' to our main script in 'libexec'.
