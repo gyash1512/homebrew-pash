@@ -3,7 +3,7 @@ class Pash < Formula
   desc "AI-powered pre-push code review"
   homepage "https://github.com/gyash1512/PASH"
   url "https://github.com/gyash1512/PASH/archive/refs/tags/v0.1.0.tar.gz"
-  sha256 "5a5183cbd311b79d77839405aca4bb07a63e985b6bc71d4fd108cd231d4948da"
+  sha256 "903f6ede40893cc81e7b9e402ab37fe214553abdccc5fe32421408c1a007f60a"
   license "MIT"
 
   depends_on "git"
@@ -15,7 +15,6 @@ class Pash < Formula
     # specific to this formula. It's a good place to put all the files.
     libexec.install "pash_test.sh"
     libexec.install "review_module.sh"
-    libexec.install ".pash_config"
 
     # The 'bin' is a directory that Homebrew adds to the user's PATH.
     # We create a symbolic link from the 'bin' to our main script in 'libexec'.
